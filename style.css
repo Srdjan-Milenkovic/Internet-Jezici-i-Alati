@@ -151,11 +151,12 @@ footer a:hover{color: white;}
     src: url(fonts/Barlow/Barlow-Bold.ttf);}
 @font-face {font-family: barlow;
     src: url(fonts/Barlow/Barlow-Regular.ttf);}
-@media screen and (max-width:800px) {
+@media screen and (max-width:920px) {
     nav{flex-direction: column;
     justify-content: flex-start;
     align-items: flex-start;
-    gap: 20px;}
+    gap: 20px;}}    
+@media screen and (max-width:800px) {
 .cameragroup{flex-direction: column;
     justify-content: center;
     align-items: center;}
